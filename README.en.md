@@ -1,6 +1,6 @@
 # maestro-roteador
 
-> English version of [README.md](README.md) (Portuguese is the primary document). Skill translation: [skills/maestro-roteador/SKILL.en.md](skills/maestro-roteador/SKILL.en.md).
+> English version of [README.md](README.md) (Portuguese is the primary document). Skill translation: [skills/arckhe-maestro-roteador/SKILL.en.md](skills/arckhe-maestro-roteador/SKILL.en.md).
 
 ![Skill guides, orchestrator decides, agent executes](guia/assets/hero-maestro.jpg)
 
@@ -139,7 +139,7 @@ The skill was written against a measured baseline: without it, agents collapse e
 
 ```
 skills/
-  maestro-roteador/
+  arckhe-maestro-roteador/
     SKILL.md       # the skill (Portuguese, operational): principle, procedure, table, traps, cache, output
     SKILL.en.md    # English translation of the skill
 guia/
@@ -154,10 +154,10 @@ README.en.md       # this file
 
 ```bash
 git clone https://github.com/linnoff88-dev/maestro-roteador.git
-ln -sfn "$(pwd)/maestro-roteador/skills/maestro-roteador" ~/.claude/skills/maestro-roteador
+ln -sfn "$(pwd)/arckhe-maestro-roteador/skills/maestro-roteador" ~/.claude/skills/maestro-roteador
 ```
 
-Or copy the `skills/maestro-roteador/` folder into `~/.claude/skills/` (user skills) or a project's `.claude/skills/`.
+Or copy the `skills/arckhe-maestro-roteador/` folder into `~/.claude/skills/` (user skills) or a project's `.claude/skills/`.
 
 ## Usage
 

@@ -1,8 +1,8 @@
 ï»¿# maestro-roteador
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -13,7 +13,7 @@ Skill de **triagem de modelo e esforêÂ§o** para Claude Code: recebe um prob
 **Guia completo (landing + passo a passo):** https://linnoff88-dev.github.io/arckhe-/guia/
 **Tira-dêÂºvidas para iniciantes (analogias, FAQ e passo a passo):** [docs/guia-explicativo.md](docs/guia-explicativo.md)
 **ReferêÂªncia de dados de esforêÂ§o (Opus 5.5 e GPT-6 Astra, com grêÂ¡ficos):** https://linnoff88-dev.github.io/arckhe-/guia/esforco/ ê¢â¬â evidêÂªncia de terceiros que reforêÂ§a a escada; nêÂ£o altera o procedimento.
-**English version:** [README.en.md](README.en.md) êÂ· [SKILL.en.md](skills/maestro-roteador/SKILL.en.md)
+**English version:** [README.en.md](README.en.md) êÂ· [SKILL.en.md](skills/arckhe-maestro-roteador/SKILL.en.md)
 
 ---
 
@@ -145,7 +145,7 @@ A skill foi escrita contra um baseline medido: sem ela, agentes colapsam qualque
 
 ```
 skills/
-  maestro-roteador/
+  arckhe-maestro-roteador/
     SKILL.md       # a skill: princêÂ­pio, procedimento, tabela, armadilhas, cache, saêÂ­da
     SKILL.en.md    # traduêÂ§êÂ£o em inglêÂªs da skill
 guia/
@@ -159,10 +159,10 @@ docs/
 
 ```bash
 git clone https://github.com/linnoff88-dev/maestro-roteador.git
-ln -sfn "$(pwd)/maestro-roteador/skills/maestro-roteador" ~/.claude/skills/maestro-roteador
+ln -sfn "$(pwd)/arckhe-maestro-roteador/skills/maestro-roteador" ~/.claude/skills/maestro-roteador
 ```
 
-Ou copie a pasta `skills/maestro-roteador/` para `~/.claude/skills/` (skills de usuêÂ¡rio) ou `.claude/skills/` de um projeto.
+Ou copie a pasta `skills/arckhe-maestro-roteador/` para `~/.claude/skills/` (skills de usuêÂ¡rio) ou `.claude/skills/` de um projeto.
 
 ## Uso
 
@@ -185,6 +185,6 @@ MIT ê¢â¬â projeto de pesquisa/educaêÂ§êÂ£o ARCKHÉ.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
