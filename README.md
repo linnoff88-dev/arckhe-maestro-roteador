@@ -1,4 +1,4 @@
-[![arckhe-maestro-roteador — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-maestro-roteador/)
+[![arckhe-maestro-roteador — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-maestro-roteador/guia/index.html)
 
 # maestro-roteador
 
