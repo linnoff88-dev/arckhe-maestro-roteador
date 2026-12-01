@@ -6,7 +6,7 @@
 
 A **model-and-effort triage** skill for Claude Code: it takes a raw problem and decides which model (haiku / sonnet / opus / fable) and which reasoning effort (low → max) to use for each part of the work, before dispatching subagents or workflows.
 
-**Full guide (landing + step-by-step, in Portuguese):** https://linnoff88-dev.github.io/arckhe-/guia/
+**Full guide (landing + step-by-step, in Portuguese):** https://linnoff88-dev.github.io/arckhe-maestro-roteador/guia/
 **Beginner FAQ with analogies and a step-by-step (Portuguese):** [docs/guia-explicativo.md](docs/guia-explicativo.md)
 
 ---
@@ -153,7 +153,7 @@ README.en.md       # this file
 ## Install
 
 ```bash
-git clone https://github.com/linnoff88-dev/maestro-roteador.git
+git clone https://github.com/linnoff88-dev/arckhe-maestro-roteador.git
 ln -sfn "$(pwd)/arckhe-maestro-roteador/skills/maestro-roteador" ~/.claude/skills/maestro-roteador
 ```
 
