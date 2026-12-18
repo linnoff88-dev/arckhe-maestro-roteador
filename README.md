@@ -9,7 +9,7 @@ Skill de **triagem de modelo e esforço** para Claude Code: recebe um problema b
 **Guia completo (landing + passo a passo):** https://linnoff88-dev.github.io/arckhe-maestro-roteador/guia/
 **Tira-dúvidas para iniciantes (analogias, FAQ e passo a passo):** [docs/guia-explicativo.md](docs/guia-explicativo.md)
 **Referência de dados de esforço (Opus 5.5 e GPT-6 Astra, com gráficos):** https://linnoff88-dev.github.io/arckhe-maestro-roteador/guia/esforco/ — evidência de terceiros que reforça a escada; não altera o procedimento.
-**English version:** [README.en.md](README.en.md) · [SKILL.en.md](https://linnoff88-dev.github.io/arckhe-maestro-roteador/)
+**English version:** [README.en.md](README.en.md) · [SKILL.en.md](https://linnoff88-dev.github.io/arckhe-maestro-roteador/guia/)
 
 ---
 
